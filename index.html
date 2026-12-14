@@ -2,10 +2,98 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaCleaner Pro</title>
-<style>body { max-width: 40rem; margin: 0 auto; padding: 1.5rem; font: 17px/1.8 -apple-system, sans-serif; }</style>
-<h1>MediaCleaner Pro</h1>
-<p><a href="privacy.html">Privacy policy</a></p>
-<p><a href="terms.html">Terms of use</a></p>
-<p><a href="support.html">Support</a></p>
+<title>MediaCleaner Pro: remove anyone from your photos</title>
+<meta name="description" content="Pick a face and remove that person's photos from your iPhone. Everything is scanned on your phone and nothing is uploaded.">
+<meta property="og:title" content="MediaCleaner Pro">
+<meta property="og:description" content="Remove anyone from your photos. Everything stays on your iPhone.">
+<meta property="og:image" content="https://bugwarez.github.io/mediacleanerpro-site/assets/og.jpg">
+<meta property="og:url" content="https://bugwarez.github.io/mediacleanerpro-site/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/touch.png">
+<link rel="apple-touch-icon" href="assets/touch.png">
+<link rel="stylesheet" href="style.css">
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="" width="36" height="36">MediaCleaner Pro</a>
+  <label class="lang"><span class="sr" data-t="lang">Language</span><select id="lang"></select></label>
+</header>
+
+<main>
+  <section class="hero">
+    <h1><span data-t="h1">Some photos you keep.</span> <span data-t="h2">Some people you don’t.</span></h1>
+    <p class="lead" data-t="intro"></p>
+    <div class="store"></div>
+  </section>
+
+  <section class="roll" aria-labelledby="try">
+    <div class="tray">
+      <p id="try" data-t="tap">Tap a face.</p>
+      <div class="faces"></div>
+      <p class="status" aria-live="polite"><span id="count"></span> <button id="undo" type="button" hidden data-t="back">Put them back</button></p>
+    </div>
+    <div class="wall" aria-hidden="true"></div>
+  </section>
+
+  <section class="vault">
+    <h2 data-t="zero">Nothing leaves your iPhone.</h2>
+    <p data-t="private"></p>
+    <p data-t="review"></p>
+  </section>
+
+  <section class="screens">
+    <h2 data-t="shots">Inside the app</h2>
+    <div class="strip" tabindex="0"></div>
+  </section>
+
+  <section class="does"></section>
+
+  <section class="watch">
+    <h2 data-t="watch">Watch</h2>
+    <div class="player">
+      <figure class="tall"><video id="v-ad" controls playsinline preload="none"></video><figcaption data-t="short">15 seconds</figcaption></figure>
+      <div class="wide">
+        <figure><video controls playsinline preload="none" src="assets/video/launch.mp4" poster="assets/poster/launch.jpg"></video><figcaption><span data-t="launch">The launch film</span> <small data-t="english">In English</small></figcaption></figure>
+        <figure><video controls playsinline preload="none" src="assets/video/tour.mp4" poster="assets/poster/tour.jpg"></video><figcaption><span data-t="tour">The full tour</span> <small data-t="english">In English</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="price">
+    <h2 data-t="price">Price</h2>
+    <dl>
+      <div><dt><span data-t="free">Scanning</span><small data-t="freeNote"></small></dt><dd>$0</dd></div>
+      <div><dt><span data-t="yearly">Pro, yearly</span><small data-t="trial"></small></dt><dd>$24.99</dd></div>
+      <div><dt><span data-t="monthly">Pro, monthly</span></dt><dd>$4.99</dd></div>
+      <div><dt><span data-t="lifetime">Pro, for life</span><small data-t="once"></small></dt><dd>$44.99</dd></div>
+    </dl>
+    <p class="fine" data-t="usd"></p>
+    <p class="fine" data-t="proNote"></p>
+  </section>
+
+  <section class="faq">
+    <h2 data-t="faq">Questions</h2>
+    <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+    <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+    <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+    <details><summary data-t="q5"></summary><p data-t="a5"></p></details>
+  </section>
+
+  <section class="end">
+    <img src="assets/icon.png" alt="" width="96" height="96">
+    <h2>MediaCleaner Pro</h2>
+    <div class="store"></div>
+  </section>
+</main>
+
+<footer>
+  <nav><a href="privacy.html" data-t="privacy">Privacy policy</a><a href="terms.html" data-t="terms">Terms of use</a><a href="support.html" data-t="support">Support</a><a href="mailto:bugwarez.apps@gmail.com">bugwarez.apps@gmail.com</a></nav>
+  <nav class="social"><a href="https://www.tiktok.com/@mediacleaner.pro" rel="me">TikTok</a><a href="https://www.instagram.com/mediacleanerpro/" rel="me">Instagram</a><a href="https://www.youtube.com/@MediaCleanerPro" rel="me">YouTube</a></nav>
+  <p class="fine" data-t="faceNote"></p>
+  <p class="fine" data-t="ai"></p>
+  <p class="fine">Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc.</p>
+</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
 </html>
