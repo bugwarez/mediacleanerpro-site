@@ -1,5 +1,5 @@
 // No third-party requests, no analytics, no cookies. The chosen language is kept in localStorage.
-const STORE_URL = ''; // Set to the App Store link once the app is live.
+const STORE_URL = 'https://apps.apple.com/app/id6846781420';
 
 const $ = (s) => document.querySelector(s);
 const el = (tag, props = {}, ...kids) => {
